@@ -1,9 +1,12 @@
 # disputeiq-io/.github (`diq-org-github`)
 
-Organization profile and reusable GitHub Actions workflows for DisputeIQ.
+Organization profile, shared governance templates, and reusable GitHub Actions CI workflows for **DisputeIQ**.
 
-## Reusable Workflows
+## Contents
 
-- [java-service.yml](.github/workflows/java-service.yml): Commitlint, Maven `verify` (Spotless, Checkstyle, JUnit/Testcontainers, JaCoCo), Trivy scan, optional eval gate, Jib + cosign + OCI Helm push.
-- [web-app.yml](.github/workflows/web-app.yml): Commitlint, `npm ci`, ESLint (`--max-warnings=0`), Prettier check, `tsc`, Vitest, and Vite build.
-- [helm-chart.yml](.github/workflows/helm-chart.yml): Strict `helm lint` and `kubeconform` schema validation.
+- **Organization Profile**: [`profile/README.md`](profile/README.md) — displayed on the `disputeiq-io` GitHub organization overview page.
+- **Reusable Workflows** (`.github/workflows/`):
+  - `java-service.yml` — Gradle 8.10.2 / Java 21 build, Checkstyle, test, and container image workflow.
+  - `web-app.yml` — Node 20 / Vite build, ESLint, Prettier, TypeScript, and Vitest workflow.
+  - `helm-chart.yml` — Helm chart lint and packaging workflow.
+- **Governance & Tooling Hygiene**: `AGENTS.md`, `commitlint.config.mjs`, `renovate.json`, `.editorconfig`, `.github/CODEOWNERS`, `.github/pull_request_template.md`.
